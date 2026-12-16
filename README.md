@@ -21,14 +21,14 @@ icon-192.png, icon-512.png, icon-maskable-512.png, apple-touch-icon.png, favicon
 
 ## Publicar en GitHub Pages
 
-1. Creá un repositorio nuevo, por ejemplo `vacaciones-pigus`.
+1. Creá un repositorio nuevo, por ejemplo `vacacionespigus`.
 2. Subí **todo el contenido** de esta carpeta a la raíz del repositorio (no la carpeta en sí).
 3. En el repositorio: **Settings → Pages → Build and deployment**, elegí **Deploy from a branch**, rama `main`, carpeta `/ (root)` y guardá.
-4. En uno o dos minutos la app queda en `https://opesoc2013-art.github.io/vacaciones-pigus/` (si usás tu cuenta opesoc2013-art y ese nombre de repositorio).
+4. En uno o dos minutos la app queda en `https://opesoc2013-art.github.io/vacacionespigus/` (si usás tu cuenta opesoc2013-art y ese nombre de repositorio).
 
 ## Actualizar
 
-Si cambiás algún archivo, subí también `sw.js` con el número de versión aumentado (`vacaciones-pigus-v3`, etc.) para que los celulares que ya la instalaron tomen los cambios.
+Si cambiás algún archivo, subí también `sw.js` con el número de versión aumentado (`vacaciones-pigus-v5`, etc.) para que los celulares que ya la instalaron tomen los cambios.
 
 ---
 Hecho por DFF

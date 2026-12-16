@@ -10,16 +10,16 @@
 <meta property="og:site_name" content="Vacaciones Pigus">
 <meta property="og:title" content="Vacaciones Pigus">
 <meta property="og:description" content="Paseos por Ostende, Valeria del Mar, Pinamar y Cariló, con mapas y lugares pet friendly.">
-<meta property="og:url" content="https://opesoc2013-art.github.io/vacaciones-pigus/">
-<meta property="og:image" content="https://opesoc2013-art.github.io/vacaciones-pigus/preview.jpg">
-<meta property="og:image:secure_url" content="https://opesoc2013-art.github.io/vacaciones-pigus/preview.jpg">
+<meta property="og:url" content="https://opesoc2013-art.github.io/vacacionespigus/">
+<meta property="og:image" content="https://opesoc2013-art.github.io/vacacionespigus/preview.jpg">
+<meta property="og:image:secure_url" content="https://opesoc2013-art.github.io/vacacionespigus/preview.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vacaciones Pigus: playa con sombrilla, sol y huellitas">
 <meta property="og:locale" content="es_AR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://opesoc2013-art.github.io/vacaciones-pigus/preview.jpg">
+<meta name="twitter:image" content="https://opesoc2013-art.github.io/vacacionespigus/preview.jpg">
 <meta name="theme-color" content="#1f6f99">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -118,6 +118,26 @@ main{max-width:1100px;margin:0 auto;padding:0 16px}
 .dots svg{position:absolute;right:-4px;top:-4px;width:18px;height:18px;color:var(--pet);background:var(--card);border-radius:50%;padding:2px}
 .nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
 
+.food{padding:22px 0 4px}
+.food h2{font-size:26px;display:flex;align-items:center;gap:10px}
+.food h2 svg{width:28px;height:28px;color:var(--acc)}
+.food>p{margin:6px 0 12px;color:var(--mut);font-size:15px}
+.fil{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.fil button{min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);font-weight:600}
+.fil button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fgrp h3{font-size:18px;margin:14px 0 8px;display:flex;align-items:center;gap:8px}
+.fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px}
+.fi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:var(--ink);min-height:44px}
+.fi .ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none;color:#fff}
+.fi .ico svg{width:24px;height:24px}
+.fi b{display:block;font-size:17px}
+.fi small{display:block;color:var(--mut);font-size:14px}
+.fi .tag{display:inline-block;margin-top:4px;font-size:13px;padding:1px 8px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.pr{font-family:Archivo,sans-serif;font-weight:800;letter-spacing:1px;padding:2px 10px;border-radius:12px;font-size:14px}
+.pr1{background:light-dark(#dcefdc,#1f3d27);color:light-dark(#22603a,#9fd8a9)}
+.pr2{background:light-dark(#fbeccc,#4a3a14);color:light-dark(#7a5300,#f3cf7a)}
+.pr3{background:light-dark(#fadcd2,#4d241a);color:light-dark(#9a2f12,#f4a98f)}
+
 .tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}
 .tl div{border-top:4px solid var(--acc);background:var(--card);padding:12px 14px;border-radius:0 0 10px 10px;font-size:15px}
 .tl b{display:block;font-family:Archivo,sans-serif;font-size:21px;color:var(--acc)}
@@ -158,6 +178,8 @@ footer{padding:22px 0 10px;font-size:14px;color:var(--mut);text-align:center}
 <symbol id="i-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></g></symbol>
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7z" fill="currentColor"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></symbol>
 <symbol id="i-shell" viewBox="0 0 24 24"><path d="M12 3c5 0 9 4.5 9 9.5 0 3-2 5.5-4 6.5H7c-2-1-4-3.5-4-6.5C3 7.5 7 3 12 3z" fill="currentColor"/><g stroke="#fff" stroke-width="1.3" opacity=".7"><path d="M12 19V5M8 18.5 6 8M16 18.5l2-10.5"/></g></symbol>
+<symbol id="i-food" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10"/><path d="M17 21V3c-2.5 1.5-3.5 4-3.5 7.5V13H17"/></g></symbol>
+<symbol id="i-cone" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5" fill="currentColor"/><path d="M7.5 10.5 12 22l4.5-11.5z" fill="currentColor" opacity=".7"/></symbol>
 <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 11l2-5h10l2 5h1a1 1 0 0 1 1 1v5h-2a2 2 0 0 1-4 0H9a2 2 0 0 1-4 0H3v-5a1 1 0 0 1 1-1z" fill="currentColor"/></symbol>
 <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4" r="2" fill="currentColor"/><path d="M12 8l-3 4 2 2v7M12 8l3 3h3M11 14l-3 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
@@ -270,6 +292,9 @@ tips: [["Calles de arena", "Cariló casi no tiene asfalto ni alumbrado. De noche
 }
 ];
 
+// Lugares para comer. p = nivel de precio de Google Maps: 1 barato, 2 medio, 3 elevado.
+const COMIDA = {"ostende": [{"n": "Parador Barlovento", "t": "Parador frente al mar", "ds": "Salado", "p": 2, "a": "Progreso 1, Ostende", "id": "ChIJfY8HNlacnJUR3ZDTI7Ske4k"}, {"n": "Juana's M.", "t": "Pizzería", "ds": "Salado", "p": 1, "a": "Av. Robette 536, Ostende", "id": "ChIJN2sOrgGdnJURZ98Ve6IhIgA"}, {"n": "Buen Apetito", "t": "Rotisería", "ds": "Salado", "p": 1, "a": "Victor Hugo 849, Ostende", "id": "ChIJ_6lTqQadnJURSEShDrNtjaA"}, {"n": "Flower Ideal", "t": "Panadería", "ds": "Dulce y salado", "p": 1, "a": "Victor Hugo 1664, Ostende", "id": "ChIJeRht4g2dnJUR-i3MZwsb5OA"}], "valeria": [{"n": "Utopía Restomar", "t": "Pescados y mariscos", "ds": "Salado", "p": 3, "a": "San Martín 48 (junto a la pasarela del médano)", "id": "ChIJtRyytKydnJURXF8sMgkhA-M"}, {"n": "Pasta Nostra Ristorante", "t": "Cocina italiana", "ds": "Salado", "p": 3, "a": "Av. Espora 562", "id": "ChIJlyMAT66dnJURS_N6pm0gzVA"}, {"n": "Il Gatto Nero", "t": "Pizzería napolitana", "ds": "Salado", "p": 3, "a": "Espora 2226, entre Junín y Ayacucho", "id": "ChIJL9CSoACdnJURAFvjRyRzCx8"}, {"n": "El Chanquete", "t": "Restaurante", "ds": "Salado", "p": 2, "a": "Av. Espora 565", "id": "ChIJiexWTq6dnJURa0XX0KDhE1k"}, {"n": "La Parrillita de Ostende", "t": "Parrilla", "ds": "Salado", "p": 2, "a": "Av. Espora 937", "id": "ChIJn0sswfOdnJUR0TR1vrqjR2U"}, {"n": "Frida", "t": "Cafetería", "ds": "Dulce", "p": 2, "a": "Azopardo y Espora", "id": "ChIJ0UwoZwCdnJURaZKR5rEodNg"}, {"n": "The German Take Away", "t": "Comida para llevar", "ds": "Salado", "p": 1, "a": "Av. Espora 1722", "id": "ChIJEbfWsqGdnJURmTEQDdnQ6c8"}, {"n": "Viva la pizza", "t": "Pizzería", "ds": "Salado", "p": 1, "a": "Sebastián El Cano 2455", "id": "ChIJT_LXAm2dnJURsWiBplqNY7k"}, {"n": "Churrería La Estrella", "t": "Panadería y churrería", "ds": "Dulce", "p": 1, "a": "Azopardo 732", "id": "ChIJRUBl9eudnJURHKj9VgTsXvI"}], "pinamar": [{"n": "El Dorado, Club del Mar", "t": "Pescados y mariscos", "ds": "Salado", "p": 3, "a": "Av. del Mar 99", "id": "ChIJW4MDYe2cnJURWeYhGd9bq18"}, {"n": "Estilo Criollo", "t": "Restaurante", "ds": "Salado", "p": 3, "a": "Av. Bunge 768", "id": "ChIJX1fJfeWcnJURmdJCHj3KtKc"}, {"n": "El Atlántico", "t": "Pescados y mariscos", "ds": "Salado", "p": 2, "a": "Av. del Mar y Av. Bunge", "id": "ChIJebKzovKcnJURo0R2GBCqNpo"}, {"n": "Tante Pinamar", "t": "Restaurante", "ds": "Salado", "p": 2, "a": "Av. De las Artes 35", "id": "ChIJX1fJfeWcnJUR4FFruTjAMXM"}, {"n": "Cioccolata Café", "t": "Cafetería", "ds": "Dulce", "p": 2, "a": "Av. Bunge 69", "id": "ChIJi2P0b0WdnJURlST9efXS_6M"}, {"n": "Casa Oxalis", "t": "Cafetería", "ds": "Dulce y salado", "p": 2, "a": "De las Burriquetas 248", "id": "ChIJkwJjvCidnJURUmHCvTUbsd8"}, {"n": "La Luisa", "t": "Rotisería y empanadas", "ds": "Salado", "p": 1, "a": "Av. Shaw 87", "id": "ChIJ2SWObL2dnJURcR9xhhoTBOg"}, {"n": "El Rey de la Media Masa", "t": "Pizzería", "ds": "Salado", "p": 1, "a": "Av. Shaw 497", "id": "ChIJJdoq19ycnJURyELq-TCbDUM"}, {"n": "Mi Pizza", "t": "Pizzería", "ds": "Salado", "p": 1, "a": "Jason 457", "id": "ChIJFTLV556dnJUREIdq5Y95790"}, {"n": "Lo de Gaby", "t": "Rotisería (Pinamar Norte)", "ds": "Salado", "p": 1, "a": "Aquiles 4065, cerca de La Frontera", "id": "ChIJK3AlC1qDnJURE3nb47ygrm0"}], "carilo": [{"n": "Mar de Fondo", "t": "Restaurante de autor", "ds": "Salado", "p": 3, "a": "Avellano esquina Becasina", "id": "ChIJoUx4a8OdnJURVWgLjEYulow"}, {"n": "A mano", "t": "Cocina argentina", "ds": "Salado", "p": 3, "a": "Avellano y Benteveo", "id": "ChIJJ_qx_-idnJURBTxtn1g-kh0"}, {"n": "Griller", "t": "Hamburguesas y grill", "ds": "Salado", "p": 3, "a": "Castaño 234", "id": "ChIJt2tmCOmdnJURIcUIZIBP00M"}, {"n": "Tante Cariló", "t": "Restaurante", "ds": "Salado", "p": 2, "a": "Av. Divisadero 1470", "id": "ChIJRRNVTemdnJURZMW_-syuJxo"}, {"n": "Parliamo Pizza e Pasta", "t": "Cocina italiana", "ds": "Salado", "p": 2, "a": "Benteveo y Castaño", "id": "ChIJq2qJuHudnJURQ44G9WHghi4"}, {"n": "Balneario Hemingway", "t": "Parador frente al mar", "ds": "Salado", "p": 2, "a": "Lambertiana y la playa", "id": "ChIJ_5IRW8SdnJURZiLVnti5cJ0"}, {"n": "La Pinocha Chocolates", "t": "Chocolates y helados", "ds": "Dulce", "p": 2, "a": "Boyero 1498, Feria del Bosque", "id": "ChIJSdK_8jednJURcx2D4LXArRI"}, {"n": "Chaltén", "t": "Empanadas y pizzas", "ds": "Dulce y salado", "p": 1, "a": "Boyero, centro comercial", "id": "ChIJ8wCLPuadnJURhCdherzl02Y"}]};
+
 const CONSEJOS_MASCOTA = [
 ["Agua fresca y sombra", "Llevá agua para tu perro y buscá sombra: los perros también pueden sufrir golpes de calor."],
 ["Horarios", "Evitá el sol fuerte del mediodía, para él y para sus patas sobre la arena caliente."],
@@ -322,7 +347,7 @@ ${escena}</section>
 ${DESTINOS.map(d => {
   const n = d.paradas.filter(p => p.pet === "si").length;
   return `<a class="dest" href="#${d.id}" style="text-decoration:none;color:inherit"><div class="ic" style="background:${d.color}">${ic(d.icono)}</div><h3>${esc(d.nombre)}</h3><p>${esc(d.resumen)}</p>
-<div class="meta"><span class="chip">${ic(d.llegada[0])}${esc(d.llegada[1])}</span><span class="chip">${ic("i-pin")}${d.paradas.length} paradas</span>${n ? `<span class="chip pet">${ic("i-paw")}${n} pet friendly</span>` : ""}</div></a>`;
+<div class="meta"><span class="chip">${ic(d.llegada[0])}${esc(d.llegada[1])}</span><span class="chip">${ic("i-pin")}${d.paradas.length} paradas</span>${(COMIDA[d.id]||[]).length ? `<span class="chip">${ic("i-food")}${COMIDA[d.id].length} para comer</span>` : ""}${n ? `<span class="chip pet">${ic("i-paw")}${n} pet friendly</span>` : ""}</div></a>`;
 }).join("")}</div></section>
 <section class="sec"><h2>Lugares pet friendly</h2>
 <p style="margin:0 0 12px;color:var(--mut)">Paradas donde hay datos de que se puede ir con mascota. Antes de ir, confirmá las reglas de esta temporada.</p>
@@ -376,8 +401,34 @@ function localidad(d) {
 <div class="nav"><button class="btn" id="prev">Anterior</button><button class="btn" id="next">Siguiente</button><a class="btn pri" id="gm" target="_blank" rel="noopener">${ic("i-pin")}Google Maps</a></div>
 </section></div>
 ${d.historia ? `<section class="sec"><h2>La historia en cuatro pasos</h2><div class="tl">${d.historia.map(h => `<div><b>${esc(h[0])}</b>${esc(h[1])}</div>`).join("")}</div></section>` : ""}
+${comer(d)}
 <section class="tips"><h2>Antes de salir</h2><div class="tg">${d.tips.map(t => `<div><b>${esc(t[0])}</b>${esc(t[1])}</div>`).join("")}</div></section>
 ${pie()}`;
+}
+
+
+const NIV = {1: ["$", "Barato"], 2: ["$$", "Medio"], 3: ["$$$", "Elevado"]};
+let filtroPrecio = 0;
+function comer(d) {
+  const L = COMIDA[d.id] || [];
+  if (!L.length) return "";
+  const grupos = [1, 2, 3].map(n => {
+    const it = L.filter(x => x.p === n);
+    const body = it.length ? `<div class="fl">${it.map(x => {
+      const dulce = x.ds === "Dulce";
+      const q = encodeURIComponent(x.n + ", " + d.nombre);
+      return `<a class="fi" href="https://www.google.com/maps/search/?api=1&query=${q}&query_place_id=${x.id}" target="_blank" rel="noopener"><span class="ico" style="background:${dulce ? "#c2568a" : d.color}">${ic(dulce ? "i-cone" : "i-food")}</span><span><b>${esc(x.n)}</b><small>${esc(x.t)} · ${esc(x.a)}</small><span class="tag">${esc(x.ds)}</span></span></a>`;
+    }).join("")}</div>` : `<p style="margin:0;color:var(--mut);font-size:15px">No encontramos lugares con este nivel de precio.</p>`;
+    return `<div class="fgrp" data-p="${n}"><h3><span class="pr pr${n}">${NIV[n][0]}</span>${NIV[n][1]}</h3>${body}</div>`;
+  }).join("");
+  return `<section class="food" id="comer"><h2>${ic("i-food")}Dónde comer</h2>
+<p>Precios según la categoría que muestra Google Maps. Tocá un lugar para ver horarios y cómo llegar.</p>
+<div class="fil" role="group" aria-label="Filtrar por precio">${[[0, "Todos"], [1, "$ Barato"], [2, "$$ Medio"], [3, "$$$ Elevado"]].map(f => `<button data-f="${f[0]}" aria-pressed="${filtroPrecio === f[0]}">${f[1]}</button>`).join("")}</div>
+${grupos}</section>`;
+}
+function aplicarPrecio() {
+  document.querySelectorAll(".fgrp").forEach(g => g.hidden = filtroPrecio !== 0 && +g.dataset.p !== filtroPrecio);
+  document.querySelectorAll(".fil button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.f === filtroPrecio));
 }
 
 const pie = () => `<footer>Ubicaciones de Google Maps; datos de fuentes turísticas y reseñas de visitantes. Los esquemas no están a escala.<br>Vacaciones Pigus · Hecho por DFF</footer>`;
@@ -412,12 +463,15 @@ function ruta() {
     mostrar(d, pendiente ?? 0);
     pendiente = null;
     filtro(d);
+    aplicarPrecio();
     $("prev").onclick = () => mostrar(d, actual - 1);
     $("next").onclick = () => mostrar(d, actual + 1);
     $("fpet").onchange = e => { soloPet = e.target.checked; store.set("pigus-solo-pet", soloPet); filtro(d); };
   }
 }
 document.addEventListener("click", e => {
+  const fb = e.target.closest("[data-f]");
+  if (fb) { filtroPrecio = +fb.dataset.f; aplicarPrecio(); return; }
   const go = e.target.closest("[data-go]");
   if (go) { pendiente = +go.dataset.k; location.hash = go.dataset.go; return; }
   const t = e.target.closest("[data-k]");
