@@ -28,7 +28,7 @@ icon-192.png, icon-512.png, icon-maskable-512.png, apple-touch-icon.png, favicon
 
 ## Actualizar
 
-Si cambiás algún archivo, subí también `sw.js` con el número de versión aumentado (`vacaciones-pigus-v5`, etc.) para que los celulares que ya la instalaron tomen los cambios.
+Si cambiás algún archivo, subí también `sw.js` con el número de versión aumentado (`vacaciones-pigus-v6`, etc.) para que los celulares que ya la instalaron tomen los cambios.
 
 ---
 Hecho por DFF

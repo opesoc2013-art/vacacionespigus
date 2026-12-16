@@ -1,5 +1,5 @@
 // Service worker: guarda la app para usarla sin conexión.
-const CACHE = "vacaciones-pigus-v4";
+const CACHE = "vacaciones-pigus-v5";
 const ARCHIVOS = [
   "./", "index.html", "manifest.webmanifest",
   "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "favicon.png", "preview.jpg"
