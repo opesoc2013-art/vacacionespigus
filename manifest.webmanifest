@@ -1,7 +1,7 @@
 {
   "name": "Vacaciones Pigus",
   "short_name": "Pigus",
-  "description": "Paseos por Ostende, Valeria del Mar, Pinamar y Cariló, con mapas y lugares pet friendly.",
+  "description": "Paseos por Ostende, Valeria del Mar, Pinamar, Cariló y Mar de las Pampas, con mapas y lugares pet friendly.",
   "lang": "es-AR",
   "start_url": "./",
   "scope": "./",
